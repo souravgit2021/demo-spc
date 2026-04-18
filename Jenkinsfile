@@ -1,7 +1,7 @@
 pipeline {
     agent any
     tools {
-        maven "MAVEN3.9"
+        maven "MVN3"
         jdk "JDK17"
     }
 
